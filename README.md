@@ -16,8 +16,8 @@ Cloudflare Workers + D1.
 
 - 1,042 commits since August 30, 2026
 - 163 API endpoints
-- 145 database tables
-- 585 automated test suites
+- 140+ database tables
+- 570+ automated test files
 
 ## The code
 
