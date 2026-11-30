@@ -14,14 +14,14 @@ Cloudflare Workers + D1.
 
 ## By the numbers
 
-- 1,042 commits since August 30, 2026
+- 1,049 commits from Aug 30 to Nov 29, 2026
 - 163 API endpoints
 - 140+ database tables
 - 570+ automated test files
 
 ## The code
 
-The code is private because it runs a live business with customer data. I can walk through it on request.
+The code is public: [hsf-dispatch-system](https://github.com/brayholcomb-max/hsf-dispatch-system). Customer and crew data in it is fictional.
 
 ## Links
 
